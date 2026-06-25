@@ -1,0 +1,20 @@
+Evcil Hayvan Irkları Resim Ekleme Rehberi
+==========================================
+
+Bu klasör (assets/img/breeds/), platformunuzdaki ırk ansiklopedisi için kendi resimlerinizi ekleyeceğiniz yerdir.
+
+NASIL EKLEME YAPILIR?
+---------------------
+1. Resminizi bu klasöre kopyalayın.
+2. Resim ismini türkçe karakter ve boşluk içermeyecek şekilde düzenleyin. 
+   (Örn: alman_coban_kopegi.jpg)
+3. 'app/breeds_data.php' dosyasındaki ilgili ırkın 'img' kısmını şu şekilde güncelleyin:
+   'img' => 'assets/img/breeds/alman_coban_kopegi.jpg'
+
+ONERILEN RESIM BOYUTLARI:
+-------------------------
+- Genişlik: 800px
+- Yükseklik: 600px
+- Format: .jpg veya .png
+
+NOT: Eğer tüm resimleri toplu halde buraya yüklerseniz, kod tarafındaki 'loremflickr' linklerini bu yerel yollarla topluca değiştirebiliriz.

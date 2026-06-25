@@ -1,0 +1,8 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /petrova/admin/
+    RewriteCond %{DOCUMENT_ROOT}/petrova/storage/.setup_locked -f
+    RewriteRule ^setup\.php$ login.php [R=302,L]
+</IfModule>

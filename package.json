@@ -1,0 +1,13 @@
+{
+  "name": "petrova-tools",
+  "private": true,
+  "scripts": {
+    "optimize:images": "node scripts/optimize-images.mjs",
+    "normalize:listings": "node scripts/normalize-listing-images.mjs",
+    "build:breed-webp": "node scripts/build-breed-webp.mjs",
+    "build:buyuk-webp": "node scripts/buyuk-gorsel-webp.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
